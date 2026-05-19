@@ -1,0 +1,41 @@
+//  Star Pattern Printing. 2
+
+/*
+import java.util.Scanner;
+class pattern2{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n,j;
+
+        System.out.print("enter no of rows: ");
+        n = sc.nextInt();
+
+        for( n=5; n>=1; n--){                                 /* n = 5, nahi dala tha, tab bhi chal raha tha 
+            for( j=1; j<=n; j++)
+                System.out.print("*");
+            System.out.println();
+        }
+    }
+ */
+
+
+import java.util.Scanner;
+class pattern2{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n,j,k=1;
+
+        System.out.print("enter no of rows: ");
+        n = sc.nextInt();
+
+        for( n=5; n>=1; n--){                                 
+            for( j=1; j<=n; j++){
+                System.out.print(j+k);
+            }
+            // k = k+1;
+            System.out.println();
+        }
+    }
+}
+
+
